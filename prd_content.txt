@@ -1,0 +1,155 @@
+ALTA OFFICE EDUCAÇÃO
+PRD — Produto Requirements Document
+ALTA OFFICE OS
+Painel Operacional Interno
+1. Visão Geral do Produto
+1.1 Contexto
+A Alta Office Educação é uma empresa de treinamento profissional que oferece cursos presenciais e online, treinamentos corporativos in company, mentorias, consultorias e licenças de software. Com múltiplas fontes de receita, eventos recorrentes em diferentes cidades e uma equipe em crescimento, a empresa opera hoje com ferramentas desconexas que dificultam a visibilidade financeira, operacional e comercial do negócio.
+1.2 Definição do Produto
+O Alta Office OS é um painel operacional interno — um sistema web centralizado que reúne gestão financeira, gestão de eventos presenciais, gestão de leads e CRM, gestão de tarefas, ferramenta de disparo em massa e gestão de projetos. Trata-se de um software proprietário desenvolvido para uso exclusivo da equipe da Alta Office.
+1.3 Objetivos Estratégicos
+Ter visibilidade financeira em tempo real: DRE, fluxo de caixa, saldos bancários e projeções
+Centralizar o planejamento e execução de eventos presenciais em todo o Brasil
+Profissionalizar o processo comercial com CRM, propostas e contratos integrados
+Aumentar a produtividade da equipe com gestão de tarefas estruturada
+Escalar a comunicação com disparos em massa para leads e alunos
+Gerenciar projetos internos de forma colaborativa e rastreável
+1.4 Usuários do Sistema
+2. Módulos do Sistema
+O Alta Office OS é composto por 6 módulos principais, cada um com escopo, funcionalidades e regras de negócio bem definidos.
+Módulo 1 — Gestão Financeira
+  CORE  
+Visão geral
+Central financeira da empresa. Permite ao fundador e gestores visualizarem a saúde financeira em tempo real, projetarem cenários e controlarem entradas e saídas com rastreabilidade por categoria.
+Receitas mapeadas
+Despesas mapeadas
+Funcionalidades
+Módulo 2 — Gestão de Eventos Presenciais
+  OPERACIONAL  
+Visão geral
+Gerencia todo o ciclo de vida de um evento presencial da Alta Office — desde o planejamento inicial até a apuração financeira pós-evento. Cada evento é tratado como um projeto com recursos, responsáveis, local e métricas próprias.
+Campos do cadastro de evento
+Status e transições
+O status do evento controla o fluxo de informações disponíveis:
+Planejado → campos de planejamento financeiro e logístico disponíveis para preenchimento
+Em andamento → confirmação de locação obrigatória; check-in de participantes liberado
+Finalizado → obriga o preenchimento do relatório pós-evento (financeiro + estratégia de vendas)
+Relatório pós-evento (status: Finalizado)
+Receita total realizada (matrículas × ticket)
+Despesas realizadas por categoria (hospedagem, alimentação, locação, materiais, tráfego)
+Lucro líquido do evento
+Estratégia de venda aplicada (campo texto livre + seleção múltipla: Lançamento / Evento presencial / WhatsApp / Tráfego pago / Indicação)
+Upsell realizado: produto ofertado, quantidade, receita gerada
+Downsell realizado: produto ofertado, quantidade, receita gerada
+Observações e lições aprendidas
+Módulo 3 — Gestão de Leads e CRM
+  COMERCIAL  
+Visão geral
+CRM nativo para gestão do pipeline comercial da Alta Office, separado por segmento B2C (alunos) e B2B (empresas). Permite gerar propostas e contratos diretamente pela plataforma, com histórico completo de interações.
+Segmentação de leads
+Pipeline de vendas (Kanban)
+Funcionalidades do CRM
+Cadastro de lead com nome, e-mail, telefone, cidade, origem, segmento e produto de interesse
+Histórico de interações: ligações, mensagens, reuniões, anotações
+Atribuição de responsável (SDR ou consultor)
+Geração de proposta comercial (template editável, com valor, escopo e prazo)
+Geração de contrato (template editável, integrado com dados do lead)
+Acompanhamento de status do contrato: rascunho → enviado → assinado → arquivado
+Filtros: por responsável, produto, status, data de criação, cidade
+Relatório de conversão: leads por etapa, taxa de fechamento, ticket médio
+Módulo 4 — Gestão de Tarefas
+  PRODUTIVIDADE  
+Visão geral
+Sistema de tarefas para a equipe interna, com hierarquia de tarefas principal e secundária, prazos, responsáveis e templates reutilizáveis.
+Estrutura de tarefas
+Tarefa principal: título, descrição, responsável, prazo, prioridade (baixa / média / alta / urgente), status
+Subtarefas: vinculadas à tarefa principal, com responsável e prazo próprios
+Checklist interno: itens dentro de uma tarefa (sem responsável separado)
+Templates de tarefas
+O administrador pode criar templates reutilizáveis para fluxos recorrentes. Ao selecionar um template, as tarefas e subtarefas são criadas automaticamente com a estrutura pré-definida. Exemplos de templates:
+Pré-evento presencial (checklist de preparação logística)
+Onboarding de novo cliente B2B
+Lançamento de curso online
+Produção de material didático
+Funcionalidades
+Visualizações: lista, kanban por status, calendário
+Filtros por responsável, prazo, prioridade, status e projeto vinculado
+Notificações de vencimento (por e-mail ou in-app)
+Comentários internos por tarefa
+Histórico de alterações por tarefa
+Módulo 5 — Ferramenta de Disparo em Massa
+  COMUNICAÇÃO  
+Visão geral
+Canal de comunicação em massa para leads e alunos. Permite envio de mensagens via WhatsApp (API oficial), e-mail ou SMS, com segmentação de lista, personalização e rastreamento de resultados.
+Funcionalidades
+⚠️ Para o canal WhatsApp, a integração deve ser feita via WhatsApp Business API (Meta) ou via provedor homologado (ex: Z-API, Evolution API, Twilio). Disparos via número pessoal violam os termos de uso do WhatsApp e resultam em banimento do número.
+Módulo 6 — Gestão de Projetos
+  OPERACIONAL  
+Visão geral
+Gerenciamento de projetos internos e de clientes, com controle de escopo, fases, responsáveis, prazos e status de entregáveis. Integrado com o módulo de tarefas.
+Funcionalidades
+Criação de projeto com nome, cliente (interno ou externo), tipo, data de início, data de entrega prevista e responsável
+Fases/etapas do projeto com status independente
+Vinculação de tarefas ao projeto (as tarefas do módulo 4 podem ser associadas a um projeto)
+Membros do projeto com papéis definidos (líder, colaborador, revisor)
+Timeline visual (Gantt simplificado) com datas das fases
+Painel de progresso: % de tarefas concluídas, dias restantes, alertas de atraso
+Comentários e arquivos anexos por projeto
+Relatório final de projeto: entregas, prazos cumpridos vs. atrasados
+3. Arquitetura e Stack Recomendada
+3.1 Visão de Alto Nível
+O Alta Office OS é uma aplicação web SPA (Single Page Application) com back-end via API REST, banco de dados relacional e integrações externas para WhatsApp e e-mail.
+3.2 Integrações Externas
+WhatsApp Business API — disparos em massa e notificações automáticas
+Meta Ads — leitura de dados de campanhas para o módulo financeiro (custo de tráfego)
+Guru Manager — leitura de alunos matriculados (via API ou importação manual)
+Google Calendar — sincronização de eventos presenciais
+n8n — automações de CRM, notificações de tarefas e relatórios periódicos
+3.3 Modelo de Dados Simplificado
+Entidades principais e seus relacionamentos:
+4. Experiência do Usuário (UX)
+4.1 Princípios de Design
+Clareza sobre complexidade — o usuário vê o que precisa ver no menor número de cliques
+Dados em destaque — números financeiros e status de eventos são o foco visual de cada tela
+Mobile-first — o fundador precisa acessar o dashboard em qualquer lugar
+Consistência visual com a identidade Alta Office (azul escuro, tipografia limpa)
+4.2 Estrutura de Navegação
+4.3 Dashboard Principal
+A tela inicial consolida os KPIs mais relevantes em cards de destaque:
+Saldo total em caixa (soma de todas as contas bancárias)
+Receita do mês atual vs. meta
+Despesas do mês atual
+Resultado do mês (lucro/prejuízo)
+Próximos eventos (data, cidade, status de confirmação de locação)
+Leads em aberto (por etapa do pipeline)
+Tarefas vencendo nos próximos 7 dias
+5. Roadmap de Desenvolvimento
+5.1 Fases de Entrega
+Prazo total estimado: 22 semanas (~5,5 meses) em equipe de 1 desenvolvedor full-stack dedicado. Com equipe de 2 desenvolvedores, o prazo cai para aproximadamente 12 semanas.
+5.2 MVP — Mínimo Viável
+Para entrar em operação o mais rápido possível, o MVP inclui as Fases 0, 1 e 2 (Fundação + Financeiro + Eventos). Com 9 semanas de desenvolvimento, o fundador já consegue:
+Registrar e visualizar todas as movimentações financeiras da empresa
+Gerenciar eventos presenciais com planejamento e relatório pós-evento
+Ter DRE e fluxo de caixa disponíveis para tomada de decisão
+6. Regras de Negócio e Requisitos Não-Funcionais
+6.1 Regras de Negócio Críticas
+Um evento só pode ser movido para 'Finalizado' se o relatório pós-evento estiver 100% preenchido
+Contratos não podem ser excluídos — apenas arquivados — para manter rastreabilidade
+Um contato marcado como opt-out nunca recebe disparo, independentemente da lista usada
+Toda movimentação financeira deve ter categoria obrigatória para compor o DRE corretamente
+Um lead movido para 'Fechado — Ganho' deve obrigatoriamente ter uma proposta vinculada
+Subtarefas não podem ter prazo posterior à tarefa pai
+Saldos bancários são inseridos manualmente — o sistema não faz integração bancária open finance na v1
+6.2 Requisitos Não-Funcionais
+7. KPIs de Sucesso do Produto
+8. Fora do Escopo (v1)
+Os itens abaixo estão fora do escopo da primeira versão e podem ser incluídos em versões futuras:
+Integração bancária via Open Finance (OFX / API de banco)
+App mobile nativo (iOS / Android) — a v1 é web responsiva
+Portal do aluno integrado (área de membros da Guru Manager)
+Emissão de nota fiscal (NF-e / NFS-e) automática
+Assinatura digital de contratos (DocuSign / ClickSign) — a v1 gera o PDF, o envio é manual
+Inteligência artificial generativa dentro do sistema (sugestão de textos, análise preditiva)
+Marketplace ou revenda do sistema para terceiros
+Alta Office OS — PRD v1.0.0
+Miqueias Rodrigues | Alta Office Educação | Junho 2025
