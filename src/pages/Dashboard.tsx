@@ -8,7 +8,6 @@ import {
   CheckSquare,
   ArrowUpRight,
   ArrowDownRight,
-  Zap,
   MapPin,
   Clock,
 } from 'lucide-react'

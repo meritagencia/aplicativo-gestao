@@ -10,7 +10,6 @@ import {
   Settings,
   LogOut,
   Zap,
-  Menu,
   X,
   Package,
 } from 'lucide-react'
